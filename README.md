@@ -35,4 +35,4 @@ To get the latest version later: `cd anvil-object-storage-training && git pull`
 
 - [Anvil Object Storage guide](https://docs.rcac.purdue.edu/userguides/anvil/objectstorage/)
 - [RCAC dataset catalog](https://docs.rcac.purdue.edu/datasets/)
-- Open a ticket: [ACCESS](https://support.access-ci.org/help-ticket) · [NAIRR](https://nairrpilot.org/open-support-request)
+- Open a ticket: [ACCESS](https://support.access-ci.org/help-ticket) · [NAIRR](https://nairrpilot.org/open-support-request)· [Anvil Support Hour](https://purdue.ca1.qualtrics.com/jfe/form/SV_0c7EMtiyOWjuG0K)
