@@ -21,7 +21,7 @@ public `ai-datasets` bucket still runs.
 
 ## Get started
 
-1. Open the [Anvil Notebook Service](https://notebook.anvilcloud.rcac.purdue.edu) and request 1 GPU.
+1. Open the [Anvil Notebook Service](https://notebook.anvilcloud.rcac.purdue.edu), select Anvil GPU Notebook, and request 1 core/4GB RAM with GPU (4GB).
 2. Open a terminal and clone this repository:
    ```bash
    git clone https://github.com/nnshan/anvil-object-storage-training.git
